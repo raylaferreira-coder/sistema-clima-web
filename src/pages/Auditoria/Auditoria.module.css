@@ -1,0 +1,251 @@
+.auditoriaContainer {
+  --bg-auditoria: #f8fafc;
+  --bg-card: #ffffff;
+  --txt-titulo: #0f172a;
+  --txt-sub: #475569;
+  --borda-card: #cbd5e1;
+  --borda-voltar: #cbd5e1;
+  --bg-input: #f8fafc;
+}
+
+:global(html[data-theme="dark"]) .auditoriaContainer {
+  --bg-auditoria: #09090b;
+  --bg-card: #0f172a;
+  --txt-titulo: #ffffff;
+  --txt-sub: #94a3b8;
+  --borda-card: #1e293b;
+  --borda-voltar: #1e293b;
+  --bg-input: #09090b;
+}
+
+
+.auditoriaContainer {
+  min-height: 100vh;
+  background-color: var(--bg-auditoria) !important;
+  color: var(--txt-titulo) !important;
+  padding: 40px;
+  padding-top: 1.25rem;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: 0 auto 36px auto;
+  position: relative;
+}
+
+.btnVoltar {
+  background-color: var(--bg-card) !important;
+  color: var(--txt-titulo) !important;
+  border: 2px solid var(--borda-voltar) !important;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.btnVoltar:hover {
+  border-color: #0284c7 !important;
+  opacity: 0.9;
+}
+
+.titleWrapper {
+  text-align: center;
+  flex: 1;
+}
+
+.mainTitle {
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: 0.5px;
+  color: var(--txt-titulo) !important;
+  text-transform: uppercase;
+}
+
+.tabsContainer {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid var(--borda-card);
+  padding-bottom: 12px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tab {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--txt-sub);
+  cursor: pointer;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.tab:hover {
+  color: var(--txt-titulo);
+}
+
+.activeTab {
+  color: var(--txt-titulo);
+  border-bottom: 3px solid #e74c3c;
+}
+
+.contentCard {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: var(--bg-card) !important;
+  border: 2px solid var(--borda-card) !important;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.listaContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardAuditoria {
+  background-color: var(--bg-input) !important;
+  border: 1px solid var(--borda-card) !important;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: transform 0.2s ease;
+}
+
+.cardAuditoria:hover {
+  transform: translateY(-2px);
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.cardHeaderInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--borda-card);
+  padding-bottom: 8px;
+}
+
+.operadorTitulo {
+  margin: 0;
+  color: var(--txt-titulo) !important;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.dataModificacao {
+  color: var(--txt-sub) !important;
+  font-size: 0.85rem;
+}
+
+.detalhesClimaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  background-color: var(--bg-card) !important;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--borda-card);
+}
+
+.dadoItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.dadoLabel {
+  font-weight: 600;
+  color: var(--txt-sub);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.dadoValor {
+  font-weight: 600;
+  color: var(--txt-titulo);
+  font-size: 0.95rem;
+  margin-top: 2px;
+}
+
+.justificativaBox {
+  font-size: 0.9rem;
+  color: var(--txt-titulo);
+  background-color: var(--bg-card);
+  padding: 10px 14px;
+  border-radius: 6px;
+  border-left: 4px solid #f59e0b;
+  border: 1px solid var(--borda-card);
+}
+
+.footerCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--txt-sub);
+}
+
+.statusBadge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statusPendente {
+  background-color: #f39c12;
+  color: white;
+}
+
+.statusAprovado {
+  background-color: #27ae60;
+  color: white;
+}
+
+.statusRejeitado {
+  background-color: #c0392b;
+  color: white;
+}
+
+.emptyMessage {
+  text-align: center;
+  color: var(--txt-sub) !important;
+  font-size: 1rem;
+  padding: 24px;
+}
+
+@media (max-width: 768px) {
+  .topBar {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .btnVoltar {
+    align-self: flex-start;
+  }
+}

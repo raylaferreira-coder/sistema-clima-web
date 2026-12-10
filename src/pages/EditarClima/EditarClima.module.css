@@ -1,0 +1,92 @@
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+}
+
+.formGroupRow {
+  display: flex;
+  gap: 16px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+
+.formGroup label {
+  font-size: 0.95rem; 
+  font-weight: 600;
+  color: var(--clima-texto);
+  transition: color 0.3s ease;
+}
+
+.modalForm input, .modalForm textarea {
+  background-color: var(--clima-card-bg) !important;
+  color: var(--clima-texto) !important;
+  border: 1px solid var(--clima-borda) !important;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 1rem; 
+  font-family: inherit;
+  box-sizing: border-box;
+  width: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.2s ease;
+}
+
+.modalForm input:focus, .modalForm textarea:focus {
+  outline: none;
+  border-color: var(--clima-azul) !important;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+
+.disabledInput {
+  background-color: var(--clima-borda) !important;
+  opacity: 0.6;
+  cursor: not-allowed;
+  font-weight: 600;
+}
+
+.blockMsg {
+  color: #b45309 !important;
+  font-size: 0.95rem; 
+  background-color: #fef3c7 !important;
+  border: 1px solid #f59e0b !important;
+  padding: 14px;
+  border-radius: 8px;
+  margin: 0 0 16px 0;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.errorMsg {
+  color: #ef4444 !important;
+  font-size: 0.9rem;
+  background-color: rgba(239, 68, 68, 0.1) !important;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 0 0 16px 0;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-top: 12px;
+  border-top: 1px solid var(--clima-borda);
+  padding-top: 18px;
+  transition: border-color 0.3s ease;
+}
+
+@media (max-width: 500px) {
+  .formGroupRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+}

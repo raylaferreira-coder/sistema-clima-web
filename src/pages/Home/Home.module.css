@@ -1,0 +1,78 @@
+.homeContainer {
+  --bg-home: #f8fafc;
+  --bg-header: #ffffff;
+  --txt-titulo: #0f172a;
+  --txt-sub: #475569;
+  --borda-home: #e2e8f0;
+  --bg-tag: #f1f5f9;
+}
+
+:global(html[data-theme="dark"]) .homeContainer {
+  --bg-home: #09090b;
+  --bg-header: #0f172a;
+  --txt-titulo: #ffffff;
+  --txt-sub: #94a3b8;
+  --borda-home: #1e293b;
+  --bg-tag: #1e293b;
+}
+
+.homeContainer {
+  min-height: 100vh;
+  background-color: var(--bg-home) ;
+  color: var(--txt-titulo) ;
+  padding: 40px;
+  padding-top: 140px; 
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-y: auto;
+}
+
+.homeHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--bg-header) !important;
+  padding: 28px 36px;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--borda-home) !important;
+  margin-bottom: 40px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.welcomeTitle {
+  font-size: 2.2rem;
+  color: var(--txt-titulo) !important;
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.welcomeSubtitle {
+  font-size: 1rem;
+  color: var(--txt-sub) !important;
+  margin: 0;
+}
+
+.userNameHighlight {
+  color: #38bdf8 !important; 
+  font-weight: 700;
+}
+
+.roleTag {
+  background-color: var(--bg-tag) !important;
+  color: var(--txt-titulo) !important;
+  padding: 4px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--borda-home) !important;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  width: 100%;
+  padding-bottom: 40px;
+}

@@ -1,0 +1,73 @@
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.formGroupRow {
+  display: flex;
+  gap: 16px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.formGroup label {
+  font-size: 0.95rem; 
+  font-weight: 600;
+}
+
+.modalForm input, .modalForm textarea, .selectInput {
+  background-color: var(--clima-bg) !important;
+  color: var(--clima-texto) !important;
+  border: 1px solid var(--clima-borda) !important;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 1rem; 
+  font-family: inherit;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.modalForm input:focus, .modalForm textarea:focus, .selectInput:focus {
+  outline: none;
+  border-color: var(--clima-azul) !important;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+.disabledInput {
+  background-color: var(--clima-borda) !important;
+  opacity: 0.6;
+  cursor: not-allowed;
+  font-weight: 600;
+}
+
+.errorMsg {
+  color: #ef4444;
+  font-size: 0.9rem;
+  background-color: rgba(239, 68, 68, 0.1);
+  padding: 12px;
+  border-radius: 8px;
+  margin: 0 0 16px 0;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+  margin-top: 12px;
+  border-top: 1px solid var(--clima-borda);
+  padding-top: 18px;
+}
+
+@media (max-width: 500px) {
+  .formGroupRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+}
