@@ -103,7 +103,7 @@ Para gerar a versão de produção, use `npm run build`.
 Usuário administrador criado pelo banco de exemplo da API, apenas para testes locais:
 
 - **E-mail:** admin@clima.com
-- **Senha:** [coloque aqui a senha de teste]
+- **Senha:** senha_hash_segura
 
 Ao entrar como administrador, crie o seu próprio usuário. Não reutilize essas credenciais em nenhum outro sistema.
 
